@@ -1,0 +1,23 @@
+# Large NetCDF inputs and locally generated data products stay out of Git.
+/data/
+# *remote_file_manifest*
+*.nc
+*.nc4
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+
+# Default location for generated comparison maps and reports
+# /monthly_mca/
+
+# Python build artifacts
+__pycache__/
+*.py[cod]
+
+# .out files
+*.out
+
+# Operating-system metadata
+.DS_Store
