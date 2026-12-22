@@ -1,6 +1,5 @@
 # Large NetCDF inputs and locally generated data products stay out of Git.
 /data/
-# *remote_file_manifest*
 *.nc
 *.nc4
 .DS_Store
