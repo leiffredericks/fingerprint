@@ -1,0 +1,104 @@
+archive,experiment,model,start,end,members,df
+CERESMIP,amip,CESM2,2001,2021,3,2
+CERESMIP,amip,GFDL-CM4,2001,2021,5,4
+CERESMIP,amip,GISS-E2-1-G,2001,2021,5,4
+CERESMIP,amip,GISS-E3-1,2001,2021,3,2
+CERESMIP,amip,MIROC6D,2001,2021,5,4
+CERESMIP,amip,MIROC6P,2001,2021,5,4
+CERESMIP,amip,NorESM2-3-LM,2001,2021,3,2
+CERESMIP,amip,UKESM1.3,2001,2021,3,2
+CERESMIP,amip,icon-2025.10-2,2001,2021,3,2
+CMIP6,amip,ACCESS-CM2,1994,2014,4,3
+CMIP6,amip,ACCESS-ESM1-5,1994,2014,10,9
+CMIP6,amip,BCC-CSM2-MR,1994,2014,3,2
+CMIP6,amip,BCC-ESM1,1994,2014,3,2
+CMIP6,amip,CAMS-CSM1-0,1994,2014,3,2
+CMIP6,amip,CAS-ESM2-0,1994,2014,4,3
+CMIP6,amip,CESM2,1994,2014,10,9
+CMIP6,amip,CESM2-FV2,1994,2014,3,2
+CMIP6,amip,CESM2-WACCM,1994,2014,3,2
+CMIP6,amip,CESM2-WACCM-FV2,1994,2014,3,2
+CMIP6,amip,CIESM,1994,2014,3,2
+CMIP6,amip,CanESM5,1994,2014,5,4
+CMIP6,amip,E3SM-1-0,1994,2014,3,2
+CMIP6,amip,E3SM-2-0,1994,2014,3,2
+CMIP6,amip,E3SM-2-0-NARRM,1994,2014,3,2
+CMIP6,amip,EC-Earth3,1994,2014,6,5
+CMIP6,amip,EC-Earth3-CC,1994,2014,5,4
+CMIP6,amip,EC-Earth3-Veg,1994,2014,3,2
+CMIP6,amip,FGOALS-f3-L,1994,2014,3,2
+CMIP6,amip,FGOALS-g3,1994,2014,5,4
+CMIP6,amip,GISS-E2-1-G,1994,2014,5,4
+CMIP6,amip,GISS-E2-2-G,1994,2014,5,4
+CMIP6,amip,HadGEM3-GC31-LL,1994,2014,5,4
+CMIP6,amip,HadGEM3-GC31-MM,1994,2014,4,3
+CMIP6,amip,IPSL-CM6A-LR,1994,2014,22,21
+CMIP6,amip,MIROC-ES2L,1994,2014,3,2
+CMIP6,amip,MIROC6,1994,2014,10,9
+CMIP6,amip,MPI-ESM-1-2-HAM,1994,2014,3,2
+CMIP6,amip,MPI-ESM1-2-HR,1994,2014,3,2
+CMIP6,amip,MPI-ESM1-2-LR,1994,2014,3,2
+CMIP6,amip,MRI-ESM2-0,1994,2014,3,2
+CMIP6,amip,NESM3,1994,2014,5,4
+CMIP6,amip,NorCPM1,1994,2014,10,9
+CMIP6 amip-hist,amip-hist,CAMS-CSM1-0,1889,1909,3,2
+CMIP6 amip-hist,amip-hist,CAMS-CSM1-0,1910,1930,3,2
+CMIP6 amip-hist,amip-hist,CAMS-CSM1-0,1931,1951,3,2
+CMIP6 amip-hist,amip-hist,CAMS-CSM1-0,1952,1972,3,2
+CMIP6 amip-hist,amip-hist,CAMS-CSM1-0,1973,1993,3,2
+CMIP6 amip-hist,amip-hist,CAMS-CSM1-0,1994,2014,3,2
+CMIP6 amip-hist,amip-hist,CESM2,1889,1909,3,2
+CMIP6 amip-hist,amip-hist,CESM2,1910,1930,3,2
+CMIP6 amip-hist,amip-hist,CESM2,1931,1951,3,2
+CMIP6 amip-hist,amip-hist,CESM2,1952,1972,3,2
+CMIP6 amip-hist,amip-hist,CESM2,1973,1993,3,2
+CMIP6 amip-hist,amip-hist,CESM2,1994,2014,3,2
+CMIP6 amip-hist,amip-hist,CIESM,1889,1909,3,2
+CMIP6 amip-hist,amip-hist,CIESM,1910,1930,3,2
+CMIP6 amip-hist,amip-hist,CIESM,1931,1951,3,2
+CMIP6 amip-hist,amip-hist,CIESM,1952,1972,3,2
+CMIP6 amip-hist,amip-hist,CIESM,1973,1993,3,2
+CMIP6 amip-hist,amip-hist,CNRM-CM6-1,1889,1909,10,9
+CMIP6 amip-hist,amip-hist,CNRM-CM6-1,1910,1930,10,9
+CMIP6 amip-hist,amip-hist,CNRM-CM6-1,1931,1951,10,9
+CMIP6 amip-hist,amip-hist,CNRM-CM6-1,1952,1972,10,9
+CMIP6 amip-hist,amip-hist,CNRM-CM6-1,1973,1993,10,9
+CMIP6 amip-hist,amip-hist,CNRM-CM6-1,1994,2014,10,9
+CMIP6 amip-hist,amip-hist,CanESM5,1889,1909,10,9
+CMIP6 amip-hist,amip-hist,CanESM5,1910,1930,10,9
+CMIP6 amip-hist,amip-hist,CanESM5,1931,1951,10,9
+CMIP6 amip-hist,amip-hist,CanESM5,1952,1972,10,9
+CMIP6 amip-hist,amip-hist,CanESM5,1973,1993,10,9
+CMIP6 amip-hist,amip-hist,CanESM5,1994,2014,5,4
+CMIP6 amip-hist,amip-hist,FGOALS-f3-L,1889,1909,3,2
+CMIP6 amip-hist,amip-hist,FGOALS-f3-L,1910,1930,3,2
+CMIP6 amip-hist,amip-hist,FGOALS-f3-L,1931,1951,3,2
+CMIP6 amip-hist,amip-hist,FGOALS-f3-L,1952,1972,3,2
+CMIP6 amip-hist,amip-hist,FGOALS-f3-L,1973,1993,3,2
+CMIP6 amip-hist,amip-hist,FGOALS-f3-L,1994,2014,3,2
+CMIP6 amip-hist,amip-hist,FGOALS-g3,1889,1909,4,3
+CMIP6 amip-hist,amip-hist,FGOALS-g3,1910,1930,4,3
+CMIP6 amip-hist,amip-hist,FGOALS-g3,1931,1951,4,3
+CMIP6 amip-hist,amip-hist,FGOALS-g3,1952,1972,4,3
+CMIP6 amip-hist,amip-hist,FGOALS-g3,1973,1993,4,3
+CMIP6 amip-hist,amip-hist,FGOALS-g3,1994,2014,4,3
+CMIP6 amip-hist,amip-hist,IPSL-CM6A-LR,1889,1909,3,2
+CMIP6 amip-hist,amip-hist,IPSL-CM6A-LR,1910,1930,3,2
+CMIP6 amip-hist,amip-hist,IPSL-CM6A-LR,1931,1951,3,2
+CMIP6 amip-hist,amip-hist,IPSL-CM6A-LR,1952,1972,3,2
+CMIP6 amip-hist,amip-hist,IPSL-CM6A-LR,1973,1993,3,2
+CMIP6 amip-hist,amip-hist,IPSL-CM6A-LR,1994,2014,3,2
+CMIP6 amip-hist,amip-hist,MIROC6,1889,1909,5,4
+CMIP6 amip-hist,amip-hist,MIROC6,1910,1930,5,4
+CMIP6 amip-hist,amip-hist,MIROC6,1931,1951,5,4
+CMIP6 amip-hist,amip-hist,MIROC6,1952,1972,5,4
+CMIP6 amip-hist,amip-hist,MIROC6,1973,1993,5,4
+CMIP6 amip-hist,amip-hist,MIROC6,1994,2014,5,4
+CMIP6 amip-hist,amip-hist,MRI-ESM2-0,1889,1909,5,4
+CMIP6 amip-hist,amip-hist,MRI-ESM2-0,1910,1930,5,4
+CMIP6 amip-hist,amip-hist,MRI-ESM2-0,1931,1951,5,4
+CMIP6 amip-hist,amip-hist,MRI-ESM2-0,1952,1972,5,4
+CMIP6 amip-hist,amip-hist,MRI-ESM2-0,1973,1993,5,4
+CMIP6 amip-hist,amip-hist,MRI-ESM2-0,1994,2014,5,4
+CMIP6 amip-hist,amip-hist,TaiESM1,1889,1909,3,2
+CMIP6 amip-hist,amip-hist,TaiESM1,1910,1930,3,2
